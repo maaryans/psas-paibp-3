@@ -15,6 +15,7 @@ import {
 import { useState } from 'react';
 import { ALL_SUBBAB, CURRICULUM_DATA, SCHOOL_IDENTITY } from '../data/curriculum';
 import { AppView, StudentProfile } from '../types/mpi';
+import { resolveAssetUrl } from '../utils/assets';
 import { speakIndonesian } from '../utils/speech';
 import BabIcon from './BabIcon';
 
@@ -167,7 +168,7 @@ export default function HomeView({
         <div className="lg:col-span-5 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-100 dark:bg-slate-900 flex flex-col">
           <div className="relative flex-1 min-h-[240px]">
             <img
-              src="/src/assets/images/hero_islamic_study_1796548934516.jpg"
+              src={resolveAssetUrl('/src/assets/images/hero_islamic_study_1796548934516.jpg')}
               alt="Siswa kelas 3 SD belajar Al-Qur'an dan buku catatan bersama dengan ceria"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover"
@@ -284,7 +285,7 @@ export default function HomeView({
                 <div>
                   <div className="h-36 w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
                     <img
-                      src={bab.heroImage}
+                      src={resolveAssetUrl(bab.heroImage)}
                       alt={bab.heroAlt}
                       referrerPolicy="no-referrer"
                       className="h-full w-full object-cover"
